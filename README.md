@@ -8,8 +8,6 @@ Ao ligar a TV, em vez de ficar na entrada TV por cabo, aparece um ecrã com letr
 | Sem internet ainda | "A ligar à internet... Aguarde um momento" (sem botão) |
 | Com internet | "Pressione OK para entrar na Vodafone" e o botão **OK - Entrar na Vodafone** já selecionado |
 
-![Ecrã com o botão para entrar na Vodafone](docs/menu.png)
-
 Basta carregar em **OK** no comando para abrir a Vodafone TV.
 
 ## Funcionalidades
